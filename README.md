@@ -1,6 +1,37 @@
 # Nelder-Mead
 Nelder-Mead minimization method for multiparameter function
 
+### API
+
+Starting values of function parameters:
+
+```
+std::vector<double> start{-12.0, 65.0};
+```
+
+Output optimalized  parameters:
+
+```
+std::vector<double> output;
+```
+
+Class instantiation with start parameters and function pointer:
+
+```
+NelderMead<double> minimizer(start, paraboloid);
+```
+
+Set the minimization error:
+
+```
+minimizer.setError(1e-8);
+```
+
+Run the minimizer:
+
+```
+minimizer.minimize(output);
+```
 
 ### Doc
 
