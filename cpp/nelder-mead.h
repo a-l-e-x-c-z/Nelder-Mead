@@ -267,9 +267,9 @@ double NelderMead<T>::minimizeStep()
     #endif
   }
 
-  #ifdef DEBUG
+  //#ifdef DEBUG
   printSimplex();
-  #endif
+  //#endif
 
   // calculate error
   #ifdef DEBUG
