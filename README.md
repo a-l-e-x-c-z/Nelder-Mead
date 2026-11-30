@@ -38,6 +38,15 @@ Run the minimizer:
 minimizer.minimize(output);
 ```
 
+### Golang implementation
+
+Rewrite of the C++ Nelder-Mead to golang.
+
+```
+go run nelder-mead.go
+```
+
+
 ### Doc
 
 [https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method]
