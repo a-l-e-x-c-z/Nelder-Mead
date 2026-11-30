@@ -33,6 +33,10 @@ Run the minimizer:
 minimizer.minimize(output);
 ```
 
+### z = (x-6.6)^2 + (y-18)^2 
+
+![Nelder-Mead](nelder-mead-x2-y2.png)
+
 ### Doc
 
 [https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method]
