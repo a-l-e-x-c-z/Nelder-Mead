@@ -1,6 +1,11 @@
 # Nelder-Mead
 Nelder-Mead minimization method for multiparameter function
 
+### Minimum search of paraboloid function z = (x-6.6)^2 + (y-18)^2 
+
+![Nelder-Mead](nelder-mead-x2-y2.png)
+
+
 ### API
 
 Starting values of function parameters:
@@ -32,10 +37,6 @@ Run the minimizer:
 ```
 minimizer.minimize(output);
 ```
-
-### z = (x-6.6)^2 + (y-18)^2 
-
-![Nelder-Mead](nelder-mead-x2-y2.png)
 
 ### Doc
 
